@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Generated output
+output/
+*_alt_text.csv
+*_accessible.pptx
+
+# Test files
+images/
+
+# Secrets
+.env

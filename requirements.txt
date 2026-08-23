@@ -1,0 +1,4 @@
+openai>=1.100.0
+python-pptx>=1.0.2
+pandas>=2.3.0
+Pillow>=11.0.0
